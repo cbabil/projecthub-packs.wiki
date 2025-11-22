@@ -21,11 +21,4 @@ ProjectHub Packs are ZIP-deliverable bundles of templates (and soon libraries) t
 4. Publish the ZIP URL (GitHub Release or static host).  
 5. Bump `version` and `releasedOn` for every change; re-publish.  
 
-## Wiki map
-- [[What are packs?]] — concept, folder layout, lifecycle.
-- [[Pack metadata schema]] — required/optional fields in `metadata.yaml`.
-- [[Authoring a pack]] — step‑by‑step to build, version, and package.
-- [[Installing & updating packs]] — how end‑users add or refresh packs.
-- [[Testing & quality checks]] — quick verification checklist.
-- [[Contributing]] — proposing packs to the shared repo.
-- [[Examples]] — reference layouts for python-pack and react-pack.
+→ Next: [[What are packs?]] to dive into structure and lifecycle.
