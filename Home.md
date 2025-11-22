@@ -21,4 +21,4 @@ ProjectHub Packs are ZIP-deliverable bundles of templates (and soon libraries) t
 4. Publish the ZIP URL (GitHub Release or static host).  
 5. Bump `version` and `releasedOn` for every change; re-publish.  
 
-→ Next: [[What are packs?]] to dive into structure and lifecycle.
+→ Next: [[What-are-packs]] to dive into structure and lifecycle.
