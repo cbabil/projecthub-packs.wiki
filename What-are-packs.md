@@ -28,8 +28,28 @@ Notes:
 - The layout is flexible enough to add more template folders alongside these. Add them to `contents` when you include new ones.
 
 
-### Lifecycle
-1) Author pack locally → 2) Package as ZIP → 3) Distribute URL → 4) User installs via Settings → Packs → “Install pack”.
+### Lifecycle (flow)
+1) Author pack locally.  
+2) Create a branch in `projecthub-packs`, add your pack folder, open a PR for review (structure, metadata, SemVer, install test).  
+3) After merge, cut a release and attach the pack ZIP (or publish manually) to provide a stable download URL.  
+4) Users install via ProjectHub → Settings → Packs → paste the release ZIP URL → **Install pack**.  
+5) Update cycle: bump `version` and `releasedOn`, repeat steps 2–4; reinstalling replaces the existing pack.  
+
+Workflow diagram:
+```
+[Author locally]
+      ↓
+[Branch & PR in projecthub-packs]
+      ↓ (review/approve)
+      ↓
+[Merge to main]
+      ↓
+[Release created + pack ZIP attached]
+      ↓
+[User installs via Settings → Packs → Install pack (ZIP URL)]
+      ↓
+[Reinstall with newer ZIP to update]
+```
 
 Packs are versioned. Users can reinstall a newer ZIP to upgrade; the newer version replaces the existing pack folder.
 
