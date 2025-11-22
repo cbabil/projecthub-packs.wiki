@@ -37,7 +37,7 @@ Notes:
 
 Workflow diagram (Mermaid):
 ```mermaid
-%%{init: {'flowchart': {'curve': 'basis'}, 'theme': 'dark', 'themeVariables': {'fontSize': '16px'}}}%%
+%%{init: {'flowchart': {'curve': 'basis'}, 'theme': 'dark', 'themeVariables': {'fontSize': '12px'}}}%%
 flowchart TB
     A[Author locally] --> B[Branch & PR in projecthub-packs]
     B --> C[Review & Approve]
