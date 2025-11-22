@@ -42,6 +42,8 @@ zip -r ../react-pack.zip .
    - In ProjectHub: Settings → Packs → paste file URL (`file:///.../react-pack.zip`) or host URL → Install pack.
    - Verify templates appear under Templates sidebar grouped by category.
 
-8) **Publish**
-   - Host the ZIP (GitHub releases, static file host, S3, etc.).
-   - Share the URL; users can reinstall to update.
+8) **Publish (recommended flow)**
+   - Create a branch in `projecthub-packs` (or your shared packs repo) and commit the pack folder changes with a SemVer bump and updated `releasedOn`.
+   - Open a PR and include: summary of changes, pack version bump, and proof of a local install test.
+   - After the PR merges, create a Release tagged with the new version (e.g., `python-pack-0.2.0`) and attach the pack ZIP as an asset (or let CI build/attach it).
+   - Use the Release asset URL as the canonical install link. Users paste this ZIP URL in Settings → Packs; reinstalling a newer ZIP upgrades the pack.
