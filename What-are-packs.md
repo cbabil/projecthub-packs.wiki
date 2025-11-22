@@ -35,20 +35,15 @@ Notes:
 4) Users install via ProjectHub → Settings → Packs → paste the release ZIP URL → **Install pack**.  
 5) Update cycle: bump `version` and `releasedOn`, repeat steps 2–4; reinstalling replaces the existing pack.  
 
-Workflow diagram:
-```
-[Author locally]
-      ↓
-[Branch & PR in projecthub-packs]
-      ↓ (review/approve)
-      ↓
-[Merge to main]
-      ↓
-[Release created + pack ZIP attached]
-      ↓
-[User installs via Settings → Packs → Install pack (ZIP URL)]
-      ↓
-[Reinstall with newer ZIP to update]
+Workflow diagram (Mermaid):
+```mermaid
+flowchart LR
+    A[Author locally] --> B[Branch & PR in projecthub-packs]
+    B --> C[Review & Approve]
+    C --> D[Merge to main]
+    D --> E[Release with pack ZIP asset]
+    E --> F[User installs via Settings → Packs → ZIP URL]
+    F --> G[Reinstall with newer ZIP to update]
 ```
 
 Packs are versioned. Users can reinstall a newer ZIP to upgrade; the newer version replaces the existing pack folder.
