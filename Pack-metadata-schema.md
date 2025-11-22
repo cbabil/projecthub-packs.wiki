@@ -27,3 +27,5 @@ defaultLibraries: []        # optional, reserved for future library auto-select
 **Required fields:** `name`, `version`.  
 **Recommended:** `summary`, `category`, `releasedOn`.  
 All other files inside a template folder are copied into the destination project when that template is selected.
+
+→ Next: [[Authoring-a-pack]] for the step-by-step guide.
