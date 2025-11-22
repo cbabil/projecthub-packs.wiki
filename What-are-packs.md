@@ -27,7 +27,11 @@ Notes:
 - Per-template `metadata.yaml` is optional today; the example pack keeps metadata centralized in the pack root.
 - The layout is flexible enough to add more template folders alongside these. Add them to `contents` when you include new ones.
 
+
 ### Lifecycle
 1) Author pack locally → 2) Package as ZIP → 3) Distribute URL → 4) User installs via Settings → Packs → “Install pack”.
 
 Packs are versioned. Users can reinstall a newer ZIP to upgrade; the newer version replaces the existing pack folder.
+
+
+→ Next: [[Pack-metadata-schema]] for required and optional fields.
