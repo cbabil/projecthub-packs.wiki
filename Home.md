@@ -1,24 +1,34 @@
-## Welcome
-ProjectHub Packs are ZIP-deliverable bundles of templates (and soon libraries) that users can install with one URL—no git required. This wiki shows you how to design, build, test, and publish packs so teams can spin up projects fast and consistently.
+# ProjectHub Packs
 
-## TL;DR quick start
-1) Copy `react-pack` or `python-pack` as a scaffold.  
-2) Edit `metadata.yaml` (pack + each template), set `name`, `version`, `summary`, `category`, `releasedOn`.  
-3) Drop your files under `templates/<category>/<template>/`.  
-4) `zip -r ../my-pack.zip .` (ZIP root must contain `metadata.yaml`).  
-5) Install via ProjectHub → Settings → Packs → paste the ZIP URL → **Install pack**.  
+Packs are ready-to-install bundles of templates and workspaces for ProjectHub. Install them with one click from the Marketplace—no git required.
 
-## Key concepts at a glance
-- **Pack**: a top-level bundle with its own `metadata.yaml`, versioned via SemVer.
-- **Template**: a ready-to-copy folder inside a pack, grouped by `category` (e.g., `workspaces`, `configuration`, or custom).
-- **Installation**: replaceable—reinstalling a newer version overwrites the old pack with the same `name`.
-- **Location**: packs live at `~/.projecthub/packs/<pack-name>/`.
+This is the **official marketplace**—it's built into ProjectHub by default. You can also [[Authoring-a-pack#creating-your-own-marketplace|create your own marketplace]] to host private or team packs.
 
-## Recommended workflow
-1. Design your pack (categories, templates, file layout).  
-2. Fill out metadata (pack + template) and keep summaries concise.  
-3. Package to ZIP and test-install locally.  
-4. Publish the ZIP URL (GitHub Release or static host).  
-5. Bump `version` and `releasedOn` for every change; re-publish.  
+## Get started
 
-→ Next: [[What-are-packs]] to dive into structure and lifecycle.
+1. **[[Installing-and-updating-packs|Install a pack]]** from the Marketplace in the sidebar
+2. **[[What-are-packs|Learn how packs work]]** and what's inside them
+3. **[[Authoring-a-pack|Create your own pack]]** or marketplace to share templates
+
+## Available packs
+
+| Pack | Category | Version | What's inside |
+|------|----------|---------|---------------|
+| **react-pack** | Frontend | 0.2.1 | React + TypeScript + Vite workspace, gitignore |
+| **python-pack** | Backend | 0.2.1 | Python 3.11+ workspace with ruff, mypy, pytest |
+
+## Quick start for contributors
+
+1. Copy an existing pack as a starting point
+2. Edit `metadata.yaml` with your pack details
+3. Add templates under `templates/`
+4. Zip and test-install locally
+5. Open a PR to the projecthub-packs repo
+
+## Learn more
+
+- [[Pack-metadata-schema|Metadata schema]] – Required and optional fields
+- [[File-Mapping|File mapping]] – Rename files during install
+- [[Examples|Pack examples]] – Current pack structures
+- [[Testing-and-quality-checks|Testing]] – Validate before publishing
+- [[Contributing|Contributing guide]] – PR and release process
